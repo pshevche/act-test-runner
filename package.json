@@ -1,6 +1,6 @@
 {
   "name": "act-test-runner",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Convention wrapper around https://github.com/nektos/act for e2e testing GitHub actions",
   "keywords": [
     "act",
@@ -44,7 +44,7 @@
     "test:all": "pnpm run test && pnpm run test:ts5 && pnpm run test:ts7"
   },
   "devDependencies": {
-    "@octokit/webhooks-types": "^7.6.1",
+    "@octokit/openapi-webhooks-types-transition": "~12.1.0",
     "@types/node": "^22.20.8",
     "eslint-plugin-yet-another-license-header": "^1.0.0",
     "lint-staged": "^17.7.0",
@@ -58,7 +58,7 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@octokit/webhooks-types": ">=4.0.0 <8.0.0",
+    "@octokit/openapi-webhooks-types-transition": ">=8.5.0 <13.0.0",
     "typescript": "^5.0.0-0 || ^6.0.0-0 || ^7.0.0-0"
   },
   "engines": {

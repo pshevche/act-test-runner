@@ -212,9 +212,9 @@ importers:
 
   .:
     devDependencies:
-      '@octokit/webhooks-types':
-        specifier: ^7.6.1
-        version: 7.6.1
+      '@octokit/openapi-webhooks-types-transition':
+        specifier: ~12.1.0
+        version: 12.1.0
       '@types/node':
         specifier: ^22.20.8
         version: 22.20.8
@@ -303,9 +303,11 @@ packages:
     resolution: {integrity: sha512-/coXOxUYnMMs9qo89dvi7wi+H8KZScaCxM5I7M66Sy6ftIYrHsoO5XbHr3Y598ybwHhKgZhy5NjHg7lPvPRv3A==}
     engines: {node: '>=22'}
 
-  '@octokit/webhooks-types@7.6.1':
-    resolution: {integrity: sha512-S8u2cJzklBC0FgTwWVLaM8tMrDuDMVE4xiTK4EYXM9GntyvrdbSoxqDQa+Fh57CCNApyIpyeqPhhFEmHPfrXgw==}
-    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+  '@octokit/openapi-webhooks-types-transition@12.1.0':
+    resolution: {integrity: sha512-nbIoIXMbyqQsVTXIUZd09+FhNSIlbF/E/0hVF43lOVGBoyW/zwvK5EYGQIdI71p1HgFXBrEY87BegmkhDIP+6g==}
+
+  '@octokit/openapi-webhooks-types@12.2.0':
+    resolution: {integrity: sha512-akLRXeXspSB3jZDcfxEafNbpDbTQA/86Mshg7Wq6Hn5pKSKt6epct6nSZqxlnY4hdvPkZR7G1fDXqqUn7qoAQA==}
 
   '@open-draft/until@3.0.1':
     resolution: {integrity: sha512-s7/9ELP4aP9YZtW7RJaa0Xf3RISaRH9+EFN18FtykJYRHGNrl8f9ymvoNXzjhrjmftFvkQudtuDU9RYhk0xs3A==}
@@ -1338,7 +1340,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@octokit/webhooks-types@7.6.1': {}
+  '@octokit/openapi-webhooks-types-transition@12.1.0':
+    dependencies:
+      '@octokit/openapi-webhooks-types': 12.2.0
+
+  '@octokit/openapi-webhooks-types@12.2.0': {}
 
   '@open-draft/until@3.0.1': {}
 

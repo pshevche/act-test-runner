@@ -20,7 +20,8 @@
  * SOFTWARE.
  */
 
-import { WebhookEvent } from '@octokit/webhooks-types';
+import type { WebhookEvent } from '@octokit/openapi-webhooks-types-transition';
+
 import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
