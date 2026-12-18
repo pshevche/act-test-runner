@@ -24,6 +24,11 @@
       "allowedVersions": "^22.0.0"
     },
     {
+      "description": "Skip broken @octokit/openapi-webhooks-types-transition 12.2.0",
+      "matchDepNames": ["@octokit/openapi-webhooks-types-transition"],
+      "allowedVersions": "!/^12\\.2\\.0$/"
+    },
+    {
       "description": "Keep @types/node at the minimum supported Node version",
       "matchDepNames": ["@types/node"],
       "allowedVersions": "^22.0.0"

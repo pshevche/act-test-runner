@@ -20,7 +20,7 @@
  * SOFTWARE.
  */
 
-import { WebhookEventName } from '@octokit/webhooks-types';
+import type { WebhookEventName } from '@octokit/openapi-webhooks-types-transition';
 
 import type {
   ActResourceServerSpec,

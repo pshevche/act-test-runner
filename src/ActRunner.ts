@@ -20,7 +20,11 @@
  * SOFTWARE.
  */
 
-import { WebhookEventMap, WebhookEventName } from '@octokit/webhooks-types';
+import type {
+  WebhookEventMap,
+  WebhookEventName,
+} from '@octokit/openapi-webhooks-types-transition';
+
 import { spawn } from 'node:child_process';
 
 import type {
