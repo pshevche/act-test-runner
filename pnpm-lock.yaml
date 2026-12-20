@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@octokit/openapi-webhooks-types-transition':
-        specifier: ~12.1.0
-        version: 12.1.0
+        specifier: ~12.2.0
+        version: 12.2.1
       '@types/node':
         specifier: ^22.20.8
         version: 22.20.8
@@ -276,11 +276,11 @@ packages:
     resolution: {integrity: sha512-/coXOxUYnMMs9qo89dvi7wi+H8KZScaCxM5I7M66Sy6ftIYrHsoO5XbHr3Y598ybwHhKgZhy5NjHg7lPvPRv3A==}
     engines: {node: '>=22'}
 
-  '@octokit/openapi-webhooks-types-transition@12.1.0':
-    resolution: {integrity: sha512-nbIoIXMbyqQsVTXIUZd09+FhNSIlbF/E/0hVF43lOVGBoyW/zwvK5EYGQIdI71p1HgFXBrEY87BegmkhDIP+6g==}
+  '@octokit/openapi-webhooks-types-transition@12.2.1':
+    resolution: {integrity: sha512-b1m1I3fAXik7aaqvq+b9BdWnZ20RR6a2zdc67AeW5vl3+Ty/zGpZ2sx7l1+13VGhT1d9X1isLf7Tq1qirC6CoQ==}
 
-  '@octokit/openapi-webhooks-types@12.2.0':
-    resolution: {integrity: sha512-akLRXeXspSB3jZDcfxEafNbpDbTQA/86Mshg7Wq6Hn5pKSKt6epct6nSZqxlnY4hdvPkZR7G1fDXqqUn7qoAQA==}
+  '@octokit/openapi-webhooks-types@12.2.1':
+    resolution: {integrity: sha512-9Z9hd9opyII0p2kMEjrKSpLw9Kdf6p/c3bcT/Xs4IOyNzQ9x5qVKlcImaIdZIZi1aYV83JZuIIcahr4eiLc72w==}
 
   '@open-draft/until@3.0.1':
     resolution: {integrity: sha512-s7/9ELP4aP9YZtW7RJaa0Xf3RISaRH9+EFN18FtykJYRHGNrl8f9ymvoNXzjhrjmftFvkQudtuDU9RYhk0xs3A==}
@@ -1313,11 +1313,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@octokit/openapi-webhooks-types-transition@12.1.0':
+  '@octokit/openapi-webhooks-types-transition@12.2.1':
     dependencies:
-      '@octokit/openapi-webhooks-types': 12.2.0
+      '@octokit/openapi-webhooks-types': 12.2.1
 
-  '@octokit/openapi-webhooks-types@12.2.0': {}
+  '@octokit/openapi-webhooks-types@12.2.1': {}
 
   '@open-draft/until@3.0.1': {}
 
